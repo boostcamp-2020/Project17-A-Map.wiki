@@ -1,6 +1,6 @@
 ### Map Group A
 
-# 🏠
+# [🏠](https://github.com/boostcamp-2020/Project17-A-Map/wiki)
 
 ### Documents
 - [Ground Rules]()

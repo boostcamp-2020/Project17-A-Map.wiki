@@ -1,0 +1,41 @@
+### Map Group A
+
+# 🏠
+
+### Documents
+- [Ground Rules]()
+- [기획서]()
+- [기술 스택]()
+
+### Daily Scrum
+- <details>
+    <summary><b>Week 1</b></summary>
+    <div markdown="1">
+      <ul>
+        <li><a href=''>Day 1</a></li>
+        <li><a href=''>Day 1</a></li>
+      </ul>
+    </div>
+  </details>
+- <details>
+    <summary><b>Week 2</b></summary>
+    <div markdown="1">
+      <ul>
+      </ul>
+    </div>
+  </details>
+
+### Weekly Meeting
+- [Week 1]()
+- [Week 2]()
+- [Week 3]()
+- [Week 4]()
+- [Week 5]()
+
+
+### TroubleShooting
+- [Week 1]()
+- [Week 2]()
+- [Week 3]()
+- [Week 4]()
+- [Week 5]()

@@ -1,3 +1,17 @@
+# Grounds Rules
+- 디자인 패턴
+- 디렉토리 구조
+- 깃 전략
+- 코딩 컨벤션
+
+---
+
+## 디자인 패턴
+- MVVM
+
+## 디렉토리 구조
+- MVVM 학습하며 추후 수정
+
 ## 깃 전략
 ### 브랜치
 - `master`: 언제든지 배포가 가능한 상태만을 관리하는 브랜치
@@ -14,8 +28,8 @@ master
  *->>--\
  |     |   feat/??
  |     *-->>-\
- |           |
- |           |
+ |     |     |
+ |     |     |
  |     *-<<-/
  *-<<-/
 ``` 
@@ -67,9 +81,12 @@ disabled_rules:
 excluded:
 - Pods
 ```
-### 
+### 코드 구분 주석
+```
+// MARK: - Constants
 // MARK: - Properties
 // MARK: - Views
 // MARK: - View Life Cycle
-
+// MARK: - Methods
+```
 

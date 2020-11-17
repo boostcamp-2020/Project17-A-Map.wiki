@@ -12,8 +12,8 @@
     <summary><b>Week 1</b></summary>
     <div markdown="1">
       <ul>
-        <li><a href=''>Day 1</a></li>
-        <li><a href=''>Day 1</a></li>
+        <li><a href=''>Week 1 Meeting</a></li>
+        <li><a href=''>Day 2</a></li>
       </ul>
     </div>
   </details>

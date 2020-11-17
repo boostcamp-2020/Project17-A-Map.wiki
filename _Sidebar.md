@@ -3,7 +3,7 @@
 # [🏠](https://github.com/boostcamp-2020/Project17-A-Map/wiki)
 
 ### Documents
-- [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules)
+- [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Team-Ground-Rules)
 - [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules)
 - [기획서]()
 - [기술 스택]()

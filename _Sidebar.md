@@ -5,8 +5,8 @@
 ### Documents
 - [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Team-Ground-Rules)
 - [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules-For-Dev)
-- [기획서]()
-- [기술 스택]()
+- 기획서
+- 기술 스택
 
 ### Daily Scrum
 - <details>

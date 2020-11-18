@@ -1,1 +1,1 @@
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQfu439_YtDRz3rXCkQ__iHdZm4TjuxbOgESBfNneAnjApDX3xgqn3iy-j6A8htHWz-_exfQqx40XZW/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQfu439_YtDRz3rXCkQ__iHdZm4TjuxbOgESBfNneAnjApDX3xgqn3iy-j6A8htHWz-_exfQqx40XZW/pub?gid=0&single=true&output=pdf)

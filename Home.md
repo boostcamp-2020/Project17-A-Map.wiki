@@ -1,10 +1,13 @@
 # 네이버 Map SDK를 활용한 POI Clustering Interaction Dev
+<img align="right" height="200" style="border-radius: 20%" src="https://map.pstatic.net/res/file/content/global/static/naver/og_map.png"/>
+
 **`부스트캠프 5기`** **5주 기업 프로젝트**
 
 |S008|S020|S058|S064|
 |:--:|:--:|:--:|:--:|
 |김병인|박태희|채훈기|홍경표|
 |3|14|20|46|
+
 ***
 
 ## 프로젝트 소개

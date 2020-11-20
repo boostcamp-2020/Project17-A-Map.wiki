@@ -7,6 +7,8 @@
 |3|14|20|46|
 ***
 
+<img width="400" alt="스크린샷 2020-11-20 오후 2 23 58" src="https://user-images.githubusercontent.com/46335714/99762626-4a544180-2b3c-11eb-9794-8a4c86acd217.png">
+
 ## 팀 목표
 
 ### 협업 목표

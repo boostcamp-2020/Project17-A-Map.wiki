@@ -8,6 +8,8 @@
 ***
 
 <img width="400" alt="스크린샷 2020-11-20 오후 2 23 58" src="https://user-images.githubusercontent.com/46335714/99762626-4a544180-2b3c-11eb-9794-8a4c86acd217.png">
+<img height="215" alt="스크린샷 2020-11-20 오후 2 40 40" src="https://user-images.githubusercontent.com/46335714/99762889-dc5c4a00-2b3c-11eb-8008-dddbb86eeaee.jpg">
+
 
 ## 팀 목표
 

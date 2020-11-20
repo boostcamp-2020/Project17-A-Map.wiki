@@ -8,9 +8,9 @@
 ***
 
 ## 프로젝트 소개
-<img height="300" alt="스크린샷 2020-11-20 오후 2 23 58" src="https://user-images.githubusercontent.com/46335714/99762626-4a544180-2b3c-11eb-9794-8a4c86acd217.png">
-<img height="300" alt="스크린샷 2020-11-20 오후 2 40 40" src="https://user-images.githubusercontent.com/46335714/99762889-dc5c4a00-2b3c-11eb-8008-dddbb86eeaee.jpg">
-<img height="300" src="https://user-images.githubusercontent.com/44656036/99764594-bdf84d80-2b40-11eb-9fa7-f7fe646e6fa7.gif">
+<img height="250" alt="스크린샷 2020-11-20 오후 2 23 58" src="https://user-images.githubusercontent.com/46335714/99762626-4a544180-2b3c-11eb-9794-8a4c86acd217.png">
+<img height="250" alt="스크린샷 2020-11-20 오후 2 40 40" src="https://user-images.githubusercontent.com/46335714/99762889-dc5c4a00-2b3c-11eb-8008-dddbb86eeaee.jpg">
+<img height="250" src="https://user-images.githubusercontent.com/44656036/99764594-bdf84d80-2b40-11eb-9fa7-f7fe646e6fa7.gif">
     
 ### 📍 Clustering을 활용하여 UI, UX 면에서 개선된 지도 앱을 만들기 위한 프로젝트입니다.
   - 지도 위의 수많은 마커들을 보기 좋게 군집시킵니다.

@@ -48,7 +48,7 @@
 
 
 ### Retrospect
-- [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Weekly-Meeting)
+- [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Retrospect)
 - Week 2
 - Week 3
 - Week 4

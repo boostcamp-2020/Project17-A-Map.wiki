@@ -41,5 +41,5 @@
   - 검색 결과가 없을 때 단순히 알림창 띄우기 보단 애니메이션
 
 - #### Swift를 조금 더 잘 알아보자
-  - Core Data, MVVM Architecture
+  - Core Data, MVVM Architecture, Animation
   - SwiftLint의 스타일 가이드를 열심히 받아들이자

@@ -33,7 +33,7 @@
 
 ### Weekly Meeting
 - [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Weekly-Meeting)
-- Week 2
+- [Week 2](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-Weekly-Meeting)
 - Week 3
 - Week 4
 - Week 5

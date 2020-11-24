@@ -46,7 +46,7 @@
 
 ### TroubleShooting
 - [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Trouble-Shooting)
-- Week 2
+- [Week 2](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-Trouble-Shooting)
 - Week 3
 - Week 4
 - Week 5

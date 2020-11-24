@@ -1,1 +1,12 @@
-d
+### git stash pop 시 conflict 해결
+- 문제상황
+  - ![image](https://user-images.githubusercontent.com/44656036/100040023-d8d10780-2e49-11eb-9cab-ee921b53a4e1.png)    
+  - `git stash pop` 후에 생긴 충돌을 해결했는데 커밋을 해야지 진행되는 듯 했음.
+  - 보통 merge나 rebase를 할 때 충돌이 나면 해결 후 --continue를 붙여서 진행했는데 stash는 그런게 없어서 커밋을 해야하나 싶었음.
+- 추측원인
+  - stash에서 가져온 내용과 충돌
+- 해결
+  - `git reset`
+  - ![image](https://user-images.githubusercontent.com/44656036/100040288-4f6e0500-2e4a-11eb-9036-bb73a6117211.png)
+  - 해결하고 보니 처음 문제 상황 사진속 설명에 써있듯이 `git add .`를 하면 해결 됐을 듯.. 
+  - `git reset`을 하면 충돌 내용이 unstaged 상태로 충돌 해결, `git add .`을 하면 staged 상태로 충돌 해결

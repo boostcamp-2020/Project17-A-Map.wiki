@@ -29,7 +29,7 @@
       <ul>
         <li>Day 1: Weekly Meeting</li>
         <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-D2-Daily-Scrum'>Day 2</a></li>
-        <li>Day 3</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-D3-Daily-Scrum'>Day 3</a></li>
         <li>Day 4</a></li>
         <li>Day 5</a></li>
       </ul>

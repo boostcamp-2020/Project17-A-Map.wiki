@@ -35,11 +35,19 @@
       </ul>
     </div>
   </details>
+- <details>
+    <summary><b>Week 3</b></summary>
+    <div markdown="1">
+      <ul>
+        <li>Day 1: Weekly Meeting</li>
+      </ul>
+    </div>
+  </details>
 
 ### Weekly Meeting
 - [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Weekly-Meeting)
 - [Week 2](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-Weekly-Meeting)
-- Week 3
+- [Week 3](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-Weekly-Meeting)
 - Week 4
 - Week 5
 

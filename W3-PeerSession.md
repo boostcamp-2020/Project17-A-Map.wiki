@@ -31,6 +31,4 @@ Map C 김승언, 박성민, 오동건
   - 각종 애니메이션 추가
   - 마커 추가 및 삭제
 
-# :person_doing_cartwheel: 
-
 ***

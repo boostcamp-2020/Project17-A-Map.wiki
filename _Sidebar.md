@@ -43,6 +43,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-D2-Daily-Scrum'>Day 2</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-D3-Daily-Scrum'>Day 3</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-D4-Daily-Scrum'>Day 4</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-D5-Daily-Scrum'>Day 5</a></li>
       </ul>
     </div>
   </details>

@@ -7,7 +7,7 @@
 - [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules-For-Dev)
 - [Backlog](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Backlog)
 - 기획서
-- 기술 스택
+- [기술 특장점](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기술-특장점)
 
 
 ### Daily Scrum

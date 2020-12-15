@@ -57,6 +57,15 @@
       </ul>
     </div>
   </details>
+- <details>
+    <summary><b>Week 5</b></summary>
+    <div markdown="1">
+      <ul>
+        <li>Day 1: Weekly Meeting</li>
+        <li><a href='https://github.com/boostcamp-2020/Project17-A-Map/wiki/W5-D2-Daily-Scrum'>Day 2</a></li>
+      </ul>
+    </div>
+  </details>
 
 ### Weekly Meeting
 - [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Weekly-Meeting)

@@ -6,7 +6,7 @@
 - [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Team-Ground-Rules)
 - [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules-For-Dev)
 - [Backlog](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Backlog)
-- [기술 명세서](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기능-명세서)
+- [기능 명세서](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기능-명세서)
 - [기술 특장점](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기술-특장점)
 
 

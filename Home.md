@@ -10,7 +10,6 @@
 | [@SkydevilK](https://github.com/SkydevilK) | [@yskpth91](https://github.com/yskpth91) | [@hoonv](https://github.com/hoonv) | [@kyungpyoda](https://github.com/kyungpyoda) |
 | :-------: | :-------: | :-------: | :-------: |
 | S008_김병인 | S020_박태희 | S058_채훈기 | S064_홍경표 |
-|23|29|20|46|
 
 </div>
 

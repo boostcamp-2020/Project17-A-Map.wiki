@@ -45,3 +45,12 @@
   - ![image](https://user-images.githubusercontent.com/44656036/100040288-4f6e0500-2e4a-11eb-9036-bb73a6117211.png)
   - 해결하고 보니 처음 문제 상황 사진속 설명에 써있듯이 `git add .`를 하면 해결 됐을 듯.. 
   - `git reset`을 하면 충돌 내용이 unstaged 상태로 충돌 해결, `git add .`을 하면 staged 상태로 충돌 해결
+
+---
+
+### Thread safe array
+- 문제상황
+  - 클러스터링 결과를 배열에 append 하는 작업을 비동기 병렬 처리
+
+- 추측원인
+- 해결

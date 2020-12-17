@@ -2,15 +2,15 @@
 
 # [🏠](https://github.com/boostcamp-2020/Project17-A-Map/wiki)
 
-### Documents
-- [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Team-Ground-Rules)
-- [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules-For-Dev)
-- [기능 명세서](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기능-명세서)
-- [기술 특장점](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기술-특장점)
-- [성장스토리](https://github.com/boostcamp-2020/Project17-A-Map/wiki/성장스토리)
+## Documents
+- ### [팀 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Team-Ground-Rules)
+- ### [개발 Ground Rules](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Ground-Rules-For-Dev)
+- ### [기능 명세서](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기능-명세서)
+- ### [기술 특장점](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기술-특장점)
+- ### [성장스토리](https://github.com/boostcamp-2020/Project17-A-Map/wiki/성장스토리)
+- ### [Trouble Shooting](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Trouble-Shooting)
 
-
-### Daily Scrum
+## Daily Scrum
 - <details>
     <summary><b>Week 1</b></summary>
     <div markdown="1">
@@ -69,10 +69,7 @@
     </div>
   </details>
 
-### TroubleShooting
-- [TroubleShooting](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Trouble-Shooting)
-
-### Retrospect
+## Retrospect
 - [Week 1](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W1-Retrospect)
 - [Week 2](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W2-Retrospect)
 - [Week 3](https://github.com/boostcamp-2020/Project17-A-Map/wiki/W3-Retrospect)

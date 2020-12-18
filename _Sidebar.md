@@ -9,7 +9,7 @@
 - ### [기술 특장점](https://github.com/boostcamp-2020/Project17-A-Map/wiki/기술-특장점)
 - ### [성장스토리](https://github.com/boostcamp-2020/Project17-A-Map/wiki/성장스토리)
 - ### [Trouble Shooting](https://github.com/boostcamp-2020/Project17-A-Map/wiki/Trouble-Shooting)
-
+- ### [시연 영상](https://github.com/boostcamp-2020/Project17-A-Map/wiki/시연-영상)
 ## Daily Scrum
 - <details>
     <summary><b>Week 1</b></summary>

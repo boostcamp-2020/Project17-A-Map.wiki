@@ -30,6 +30,7 @@ qorghdl@naver.com
 
 ## 하단 풀업 뷰 구현
 ### 성장한 점:
+- 풀업 뷰는 이전 프로젝트에서 한 번 구현해봤었는데, 이번 프로젝트에서 한 번 더 구현하면서 비동기 Prefetching, 캐싱 기능을 추가했고 좀 더 다양한 제스처를 대응함으로써 사용자 경험 측면에서 더 개선해보았다.
 <details>
 <summary><strong>상세정보</strong></summary>
 <div>

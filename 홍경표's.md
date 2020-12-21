@@ -8,7 +8,7 @@ qorghdl@naver.com
 ```
 ---
 
-## K-Means Clustering With Elbow Method
+## K-Means Clustering With Elbow Method 구현
 ### 성장한 점:
 - 결론부터 말하자면 `Swift`라는 언어가 이제는 내게 가장 편한 언어가 되었다고 자부할 수 있게 되었다. 교육 기간 중간중간 코딩 테스트 문제를 10개 미만을 `C++`로 풀어보면서 그래도 이럴 때는 `C++`이 더 편하구나 라고 생각했었는데, 클러스터링 알고리즘 같은 문제를 해결하다보니 `Swift`가 편해졌다고 확실히 느끼게 되었다. 부스트캠프 5개월의 교육 기간 내내 `Swift`를 쓰면서 그것의 깔끔한 스타일을 열심히 따르다보니 안좋은 코딩 습관들도 어느새 많이 사라져갔다.
 <details>
@@ -28,7 +28,7 @@ qorghdl@naver.com
 </details>
 
 
-## 하단 풀업 뷰
+## 하단 풀업 뷰 구현
 ### 성장한 점:
 <details>
 <summary><strong>상세정보</strong></summary>
